@@ -1,5 +1,5 @@
 import parrot from "../assets/parrot.png";
-import worldMap from "../assets/World-Map.png";
+import worldMap from "../assets/world-map.png";
 
 function Header() {
   return (
